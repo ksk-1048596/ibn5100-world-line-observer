@@ -13,11 +13,8 @@ Once you close the terminal, the 64KB volatile RAM is purged. Nothing remains—
 
 ## Preview
 
-<!-- Replace with your own screenshots in an ./images/ folder -->
-<!--
-![Boot Sequence](./images/boot.png)
-![Observation History](./images/history.png)
--->
+<img width="453" height="574" alt="IBN5100" src="https://github.com/user-attachments/assets/914ed0aa-10da-41ae-b14a-29748c9c2765" />
+
 
 ```text
 ========================================
