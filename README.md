@@ -13,23 +13,10 @@ Once you close the terminal, the 64KB volatile RAM is purged. Nothing remains—
 
 ## Preview
 
-<img width="453" height="574" alt="IBN5100" src="https://github.com/user-attachments/assets/914ed0aa-10da-41ae-b14a-29748c9c2765" />
+<img width="448" height="574" alt="IBN5100" src="https://github.com/user-attachments/assets/e5566560-3324-4d88-9434-c3891e554f67" />
 
 
 ```text
-========================================
-       WORLD LINE OBSERVATION
-========================================
-
-CURRENT WORLD LINE :
-WORLD LINE Beta [ZERO: MISSING LINK]
-
-DIVERGENCE : 1.129848
-EVENT LOG  : THE WORLD LINE WHERE SHE COULD NOT BE SAVED.
-OBSERVATION STATUS : MAJOR SHIFT DETECTED
-
-[O] OBSERVE  [H] HISTORY  [Q] QUIT
-```
 
 ---
 
