@@ -24,13 +24,6 @@ Once you close the terminal, the 64KB volatile RAM is purged. Nothing remains—
 
 - **1975 IBN5100 Boot & Shutdown Sequence**: Includes ASCII banner, 64KB RAM check, APL/BASIC ROM standby, external module loading (`FG204_OBS.BAS`), and volatile memory purging on exit.
 - **Pure Non-Interference & Volatile Design**: No local database, no save files, no telemetry. Session history is held strictly in memory (`Queue<object>`, up to 1,000 observations) and wiped upon shutdown.
-- **Multi-Title World Line Coverage**:
-  - Standard Attractor Fields (**Alpha**, **Beta**, **Gamma**, and **Unknown** `4.xxxxxx`–`9.xxxxxx`)
-  - Canonical Routes from **STEINS;GATE** & **STEINS;GATE 0** (including negative-divergence **Omega** field)
-  - **Linear Bounded Phenogram** (*Observer Shift* viewpoint changes)
-  - **My Darling's Embrace** (*Hiyoku Renri*, Delta field with an interactive ending)
-  - **Steins Gate (`1.048596`)**: An elusive target with a dedicated ending sequence
-- **World Line Shards**: Rare comedic moments, fan-favorite quotes, and ominous anomalies injected onto non-reserved Alpha/Beta divergences—keeping canonical divergence numbers untouched.
 - **Zero Dependencies**: Pure ASCII PowerShell script. Download and run.
 
 ---
