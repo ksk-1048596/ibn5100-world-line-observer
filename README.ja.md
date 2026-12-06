@@ -13,11 +13,7 @@
 
 ## プレビュー
 
-<!-- スクリーンショットを追加する場合は ./images/ フォルダに配置してコメントを外してください -->
-<!--
-![Boot Sequence](./images/boot.png)
-![Observation History](./images/history.png)
--->
+<img width="448" height="574" alt="IBN5100" src="https://github.com/user-attachments/assets/e5566560-3324-4d88-9434-c3891e554f67" />
 
 ```text
 ========================================
